@@ -4,7 +4,7 @@ Emacs 3D gallery learning simulation theme directory — SigmaOS component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-gallery-learning-simulation-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
